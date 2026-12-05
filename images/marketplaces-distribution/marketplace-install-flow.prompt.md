@@ -1,9 +1,9 @@
 ---
 title: Marketplace to installed plugin flow
 concept: marketplaces-distribution
-status: todo
+status: done
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/02-marketplaces-distribution.md
 ---
@@ -38,13 +38,13 @@ Keep generous spacing, large legible text, and consistent icon style. Do not add
 ```
 
 ## Must contain
-- [ ] Four numbered cards in order, arrows left to right
-- [ ] Both slash commands in card 3 spelled exactly
-- [ ] Bottom strip has exactly three cards
-- [ ] No extra words added by Gemini
+- [x] Four numbered cards in order, arrows left to right
+- [x] Both slash commands in card 3 spelled exactly
+- [x] Bottom strip has exactly three cards
+- [x] No extra words added by Gemini
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run; all text exact, no extra words or logos. Minor: card 3's lower half is empty space.
 
 ## Alt text
 Flow from a plugin repository to a marketplace catalog, to the install commands, to an enabled plugin.

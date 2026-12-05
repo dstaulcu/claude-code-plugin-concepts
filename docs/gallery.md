@@ -69,7 +69,9 @@ Create a clean, modern horizontal timeline infographic on a warm off-white backg
 
 ### Marketplace to installed plugin flow
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![Flow from a plugin repository to a marketplace catalog, to the install commands, to an enabled plugin.](../images/marketplaces-distribution/marketplace-install-flow.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 
