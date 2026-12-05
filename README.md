@@ -18,6 +18,7 @@ A curated set of notes, diagrams and prompts that explain the Claude Code plugin
 | A user | [Path for users](docs/paths/for-users.md) |
 | A developer | [Path for developers](docs/paths/for-developers.md) |
 | An administrator | [Path for administrators](docs/paths/for-administrators.md) |
+| Looking for the diagrams | [Gallery](docs/gallery.md) |
 
 ## Concepts
 
@@ -40,8 +41,11 @@ prompts/_template.prompt.md               copy this to start a new one
 Workflow:
 
 1. Copy `prompts/_template.prompt.md` to `images/<concept-slug>/<name>.prompt.md` and write the prompt (or open an existing `status: todo` record).
-2. Run the prompt in Gemini. Save the result as `<name>.png` next to the prompt file.
-3. Set `status: done`, fill in `model` and `generated`, and note what you changed on each retry under "Iterations".
-4. Embed it in the concept doc with a normal Markdown image link and cite the prompt file.
+2. Run the prompt in Gemini and download the PNG.
+3. Store it: `pwsh tools/add-image.ps1 -Source <downloaded.png> -Concept <concept-slug> -Name <name>`. This saves it as the current image (`images/<concept-slug>/<name>.png`), moves any previous render to `images/<concept-slug>/history/`, sets `status: done` and `generated:` in the record, and rebuilds the [gallery](docs/gallery.md).
+4. Note what you changed on each retry under "Iterations" in the record, and fill in `model`.
+5. Embed it in the concept doc with a normal Markdown image link and cite the prompt file.
+
+The [gallery](docs/gallery.md) shows the latest render of every image next to its prompt, with links to earlier versions. `pwsh tools/build-gallery.ps1` regenerates it.
 
 Every `.png` needs a matching `.prompt.md` (same basename). Run `pwsh tools/check-assets.ps1` to find orphans and prompts still waiting for an image.
