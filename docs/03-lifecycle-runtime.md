@@ -2,9 +2,9 @@
 
 What happens when a plugin is enabled and a session runs: what loads at start, what is loaded on demand, and when hooks fire.
 
-![Session timeline with hook events and where skills and commands load](../images/lifecycle-runtime/hook-lifecycle-timeline.png)
+> _Diagram pending: run the prompt ([hook-lifecycle-timeline.prompt.md](../images/lifecycle-runtime/hook-lifecycle-timeline.prompt.md)) in Gemini, store it with `tools/add-image.ps1`, then uncomment the line below._
 
-*Prompt: [hook-lifecycle-timeline.prompt.md](../images/lifecycle-runtime/hook-lifecycle-timeline.prompt.md)*
+<!-- ![Session timeline with hook events and where skills and commands load](../images/lifecycle-runtime/hook-lifecycle-timeline.png) -->
 
 ## What loads when
 

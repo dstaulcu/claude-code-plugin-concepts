@@ -6,7 +6,7 @@ A curated set of notes, diagrams and prompts that explain the Claude Code plugin
 - **Developers** who build, test and distribute plugins and marketplaces.
 - **Administrators** who govern which plugins a team may use.
 
-![Claude-Code ecosystem overview: user, developer and administration scopes](images/ecosystem-overview/ecosystem-three-scopes.png)
+![Claude-Code ecosystem overview: user, developer and administration scopes](images/ecosystem-overview/ecosystem-three-scopes.jpg)
 
 *Prompt: [ecosystem-three-scopes.prompt.md](images/ecosystem-overview/ecosystem-three-scopes.prompt.md)*
 
@@ -48,4 +48,4 @@ Workflow:
 
 The [gallery](docs/gallery.md) shows the latest render of every image next to its prompt, with links to earlier versions. `pwsh tools/build-gallery.ps1` regenerates it.
 
-Every `.png` needs a matching `.prompt.md` (same basename). Run `pwsh tools/check-assets.ps1` to find orphans and prompts still waiting for an image.
+Every image (png, jpg, jpeg or webp) needs a matching `.prompt.md` (same basename). Run `pwsh tools/check-assets.ps1` to find orphans and prompts still waiting for an image.

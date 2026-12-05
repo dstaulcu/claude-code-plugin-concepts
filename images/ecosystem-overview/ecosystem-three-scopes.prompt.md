@@ -1,7 +1,7 @@
 ---
 title: Claude-Code scalable ecosystem overview (three scopes)
 concept: ecosystem-overview
-status: prompt-done-image-pending   # save the PNG as ecosystem-three-scopes.png, then set status: done
+status: done
 model: Gemini
 generated: 2026-12-05
 aspect: 16:9

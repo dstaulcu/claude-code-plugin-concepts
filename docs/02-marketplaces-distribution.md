@@ -2,9 +2,9 @@
 
 A **marketplace** is a catalog of plugins. A plugin on its own is just a folder; the marketplace is what makes it discoverable and installable by name.
 
-![From plugin repo to marketplace to installed plugin](../images/marketplaces-distribution/marketplace-install-flow.png)
+> _Diagram pending: run the prompt ([marketplace-install-flow.prompt.md](../images/marketplaces-distribution/marketplace-install-flow.prompt.md)) in Gemini, store it with `tools/add-image.ps1`, then uncomment the line below._
 
-*Prompt: [marketplace-install-flow.prompt.md](../images/marketplaces-distribution/marketplace-install-flow.prompt.md)*
+<!-- ![From plugin repo to marketplace to installed plugin](../images/marketplaces-distribution/marketplace-install-flow.png) -->
 
 ## The marketplace file
 

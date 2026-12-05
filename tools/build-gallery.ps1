@@ -7,6 +7,7 @@
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot -Parent
 $imgRoot = Join-Path $repo 'images'
+$exts = '.png', '.jpg', '.jpeg', '.webp'
 
 function Get-Field([string]$text, [string]$key) {
   $m = [regex]::Match($text, "(?m)^${key}:[ \t]*([^#\r\n]*)")
@@ -29,20 +30,20 @@ foreach ($r in $records) {
   $prompt = [regex]::Match($text, '(?s)## Prompt\s*```text\r?\n(.*?)```').Groups[1].Value.Trim()
   $alt = [regex]::Match($text, '(?s)## Alt text\s*\r?\n(.*?)(\r?\n##|\z)').Groups[1].Value.Trim()
   if (-not $alt) { $alt = $title }
-  $png = Join-Path $r.DirectoryName "$name.png"
+  $img = Get-ChildItem $r.DirectoryName -File | Where-Object { $_.BaseName -eq $name -and $_.Extension.ToLowerInvariant() -in $exts } | Select-Object -First 1
   $rel = "../images/$concept"
 
   if ($concept -ne $lastConcept) { [void]$sb.Append("`n## $concept`n"); $lastConcept = $concept }
   [void]$sb.Append("`n### $title`n`n")
-  if (Test-Path $png) {
+  if ($img) {
     $meta = @($model, $generated) | Where-Object { $_ }
-    [void]$sb.Append("![$alt]($rel/$name.png)`n`n")
+    [void]$sb.Append("![$alt]($rel/$($img.Name))`n`n")
     if ($meta) { [void]$sb.Append("*Rendered: " + ($meta -join ', ') + "*`n`n") }
   } else {
     [void]$sb.Append("_Image pending; run the prompt below in Gemini, then ``tools/add-image.ps1``._`n`n")
   }
   $histDir = Join-Path $r.DirectoryName 'history'
-  $old = if (Test-Path $histDir) { Get-ChildItem $histDir -Filter "$name-*.png" | Sort-Object Name -Descending } else { @() }
+  $old = if (Test-Path $histDir) { Get-ChildItem $histDir -File | Where-Object { $_.Name -like "$name-*" -and $_.Extension.ToLowerInvariant() -in $exts } | Sort-Object Name -Descending } else { @() }
   if ($old) {
     $links = ($old | ForEach-Object { "[$($_.BaseName.Substring($name.Length + 1))]($rel/history/$($_.Name))" }) -join ' · '
     [void]$sb.Append("Earlier versions: $links`n`n")

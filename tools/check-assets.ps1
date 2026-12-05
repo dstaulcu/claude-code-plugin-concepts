@@ -5,14 +5,18 @@
 #>
 $repo = Split-Path $PSScriptRoot -Parent
 $imgDir = Join-Path $repo 'images'
+$exts = '.png', '.jpg', '.jpeg', '.webp'
+$notHistory = { $_.DirectoryName -notmatch '(\\|/)history$' }
 $bad = 0
-foreach ($p in Get-ChildItem $imgDir -Recurse -Filter *.png | Where-Object { $_.DirectoryName -notmatch '[\\/]history$' }) {
-  if (-not (Test-Path ($p.FullName -replace '\.png$', '.prompt.md'))) {
+$images = Get-ChildItem $imgDir -Recurse -File | Where-Object $notHistory | Where-Object { $_.Extension.ToLowerInvariant() -in $exts }
+foreach ($p in $images) {
+  if (-not (Test-Path (Join-Path $p.DirectoryName "$($p.BaseName).prompt.md"))) {
     Write-Warning "Image without prompt record: $($p.FullName.Substring($repo.Length + 1))"; $bad++
   }
 }
-foreach ($m in Get-ChildItem $imgDir -Recurse -Filter *.prompt.md | Where-Object { $_.DirectoryName -notmatch '[\\/]history$' }) {
-  if (-not (Test-Path ($m.FullName -replace '\.prompt\.md$', '.png'))) {
+foreach ($m in Get-ChildItem $imgDir -Recurse -Filter *.prompt.md | Where-Object $notHistory) {
+  $name = $m.Name -replace '\.prompt\.md$', ''
+  if (-not ($images | Where-Object { $_.DirectoryName -eq $m.DirectoryName -and $_.BaseName -eq $name })) {
     Write-Host "pending image: $($m.FullName.Substring($repo.Length + 1))"
   }
 }
