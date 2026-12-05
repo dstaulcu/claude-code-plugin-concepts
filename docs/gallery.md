@@ -55,7 +55,9 @@ Bottom Banner:
 
 ### Session lifecycle and hook events timeline
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![Timeline of a Claude Code session showing hook events firing from SessionStart to SessionEnd, with skill and command loading callouts.](../images/lifecycle-runtime/hook-lifecycle-timeline.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

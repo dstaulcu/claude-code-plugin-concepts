@@ -1,9 +1,9 @@
 ---
 title: Session lifecycle and hook events timeline
 concept: lifecycle-runtime
-status: todo
+status: done
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/03-lifecycle-runtime.md
 ---
@@ -19,11 +19,11 @@ Create a clean, modern horizontal timeline infographic on a warm off-white backg
 ```
 
 ## Must contain
-- [ ] Seven milestones in order, spelled exactly
-- [ ] Loop arrow between PostToolUse and PreToolUse
+- [x] Seven milestones in order, spelled exactly
+- [x] Loop arrow between PostToolUse and PreToolUse
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run; milestone names exact, callouts on the right events, loop arrow correct. Minor: no title, and the timeline sits in a lot of empty space; fine for a doc embed.
 
 ## Alt text
 Timeline of a Claude Code session showing hook events firing from SessionStart to SessionEnd, with skill and command loading callouts.
