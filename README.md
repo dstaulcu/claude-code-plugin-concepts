@@ -6,7 +6,7 @@ A curated set of notes, diagrams and prompts that explain the Claude Code plugin
 - **Developers** who build, test and distribute plugins and marketplaces.
 - **Administrators** who govern which plugins a team may use.
 
-![Claude-Code ecosystem overview: user, developer and administration scopes](images/ecosystem-overview/ecosystem-three-scopes.jpg)
+![Claude-Code ecosystem overview: user, developer and administration scopes](images/ecosystem-overview/ecosystem-three-scopes.png)
 
 *Prompt: [ecosystem-three-scopes.prompt.md](images/ecosystem-overview/ecosystem-three-scopes.prompt.md)*
 

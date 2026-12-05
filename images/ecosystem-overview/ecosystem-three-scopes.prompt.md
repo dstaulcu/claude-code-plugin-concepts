@@ -56,6 +56,7 @@ Bottom Banner:
 - [ ] Terminal window text is legible (no garbled command lines)
 
 ## Iterations
+- v2 (2026-12-05): re-run with the tightened prompt. Fixed the duplicated "PLUGIN MANIFEST" label and the garbled terminal text; four numbered components now align with their arrows. New defect: a logo-like swirl icon appeared left of the title, which does not belong in a Claude Code graphic. Next prompt should add "no logos or brand marks anywhere, title text only".
 - v1 (2026-12-05): Layout and colours matched. Defects: center column repeated "PLUGIN MANIFEST" (second one should read "SKILLS & GUIDES" subtitle shifted up, with the four labels aligned to the four arrows); terminal window text was garbled ("jira vs h: /ask"); "Markdown for Claude" appeared under the wrong label. The prompt above was tightened to fix these, not yet re-run.
 - Content caveat: "Enterprise Policy" and "Security Auditing" are admin concepts; confirm wording against current managed-settings docs before publishing.
 
