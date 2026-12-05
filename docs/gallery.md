@@ -106,7 +106,9 @@ Keep generous spacing, large legible text, and consistent icon style. Do not add
 
 ### Plugin anatomy overview
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![A plugin folder named my-plugin with five component cards around it: commands, skills, agents, hooks and MCP servers.](../images/plugin-anatomy/plugin-anatomy-overview.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

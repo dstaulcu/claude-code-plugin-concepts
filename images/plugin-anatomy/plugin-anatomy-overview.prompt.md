@@ -1,9 +1,9 @@
 ---
 title: Plugin anatomy overview
 concept: plugin-anatomy
-status: todo
+status: done
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/01-plugin-anatomy.md
 ---
@@ -19,11 +19,12 @@ Create a clean, modern technical diagram on a warm off-white background with fla
 ```
 
 ## Must contain
-- [ ] Manifest shown inside `.claude-plugin/`, other folders at plugin root
-- [ ] Exactly five component cards, spelled correctly
+- [ ] Manifest shown inside `.claude-plugin/`, other folders at plugin root (missing in v2; see Iterations)
+- [x] Exactly five component cards, spelled correctly
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): six cards instead of five; `agents/ — Subagents (isolated context)` appeared twice. Not published (#2 closed, retry tracked in #5).
+- v2 (2026-12-05): follow-up prompt in the same chat: "Keep the exact same style, colours, icons and the central folder. Fix one error: there must be exactly FIVE component cards... Delete the duplicate. Arrange the five evenly around the folder with a thin connecting line from each." Result: exactly five cards, each once, spelled correctly, no logos. Side effect: the `.claude-plugin/plugin.json` "Manifest (required)" box inside the folder was dropped. Published as is; the manifest is covered in the doc text. To restore it, re-run with "Inside the my-plugin folder, add a small box reading .claude-plugin/plugin.json and Manifest (required)".
 
 ## Alt text
-A plugin folder with its manifest at the centre and five component folders around it: commands, skills, agents, hooks and MCP servers.
+A plugin folder named my-plugin with five component cards around it: commands, skills, agents, hooks and MCP servers.

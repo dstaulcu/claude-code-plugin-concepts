@@ -19,9 +19,9 @@ my-plugin/
 
 Only `plugin.json` lives inside `.claude-plugin/`. The component folders sit at the plugin root, not inside it.
 
-> _Diagram pending: run the prompt ([plugin-anatomy-overview.prompt.md](../images/plugin-anatomy/plugin-anatomy-overview.prompt.md)) in Gemini, store it with `tools/add-image.ps1`, then uncomment the line below._
+![Plugin folder with five component cards around it: commands, skills, agents, hooks and MCP servers](../images/plugin-anatomy/plugin-anatomy-overview.png)
 
-<!-- ![Plugin anatomy: manifest and component folders around a plugin root](../images/plugin-anatomy/plugin-anatomy-overview.png) -->
+*Prompt: [plugin-anatomy-overview.prompt.md](../images/plugin-anatomy/plugin-anatomy-overview.prompt.md)*
 
 ## The manifest
 
