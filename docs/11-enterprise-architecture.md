@@ -21,9 +21,9 @@ The diagram groups these into three zones: the workstation (plane 1), a trust bo
 
 ## How a tool call is authenticated
 
-> _Diagram pending: run the prompt ([enterprise-token-flow.prompt.md](../images/enterprise-architecture/enterprise-token-flow.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![How a tool call is authenticated: workstation identity, gateway, token exchange, policy check, scoped data](../images/enterprise-architecture/enterprise-token-flow.png)
 
-<!-- ![How a tool call is authenticated: workstation identity, gateway, token exchange, policy check, scoped data](../images/enterprise-architecture/enterprise-token-flow.png) -->
+*Prompt: [enterprise-token-flow.prompt.md](../images/enterprise-architecture/enterprise-token-flow.prompt.md)*
 
 1. The **workstation** presents an identity: a device certificate for mutual TLS, or a short-lived SSO or Kerberos credential.
 2. The **gateway** terminates the connection and extracts who the caller is (the subject and user identity from the certificate or token).

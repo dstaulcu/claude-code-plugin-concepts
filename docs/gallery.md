@@ -126,7 +126,7 @@ Earlier versions: [20261206-175523](../images/enterprise-architecture/history/en
 ```text
 Create a clean, modern architecture diagram titled "ENTERPRISE REFERENCE ARCHITECTURE" on a warm off-white background. Use rounded cards, flat vector icons, clean bold sans-serif text, and clear arrows with short labels. Palette: slate blue, sage green, warm neutral gray, and a darker warm taupe. Render every word exactly as written. Short text only. Aspect ratio 16:9, wide landscape.
 
-TOP BANNER, full width under the title, warm taupe: "ENTERPRISE POLICY: managed settings on every workstation". A thin line runs from the banner down into the top of the WORKSTATION zone (not to any other card).
+TOP BANNER, full width under the title, warm taupe: "ENTERPRISE POLICY: managed settings on every workstation". A thin line runs from the banner down to the WORKSTATION zone.
 
 LAYOUT: three zones from left to right, with one card above the left zone.
 
@@ -147,7 +147,9 @@ Exactly six cards, three zone labels, one banner and five arrow labels (plugins,
 
 ### How a tool call is authenticated
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![Five steps: workstation presents identity, gateway extracts it, token service exchanges it for a short-lived token, policy engine checks access, backend returns only permitted data.](../images/enterprise-architecture/enterprise-token-flow.png)
+
+*Rendered: Gemini, 2026-12-06*
 
 <details><summary>Prompt</summary>
 

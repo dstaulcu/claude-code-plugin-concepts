@@ -1,10 +1,10 @@
 ---
 title: How a tool call is authenticated
 concept: enterprise-architecture
-status: todo
+status: done
 order: 8
 model: Gemini
-generated:
+generated: 2026-12-06
 aspect: 16:9
 used_in: docs/11-enterprise-architecture.md
 ---
@@ -32,14 +32,14 @@ Exactly five cards, each appearing once. Generous spacing and large legible text
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly five numbered cards in order, four arrows
-- [ ] Every quoted word spelled exactly
-- [ ] Bottom strip present once
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly five numbered cards in order, four arrows
+- [x] Every quoted word spelled exactly
+- [x] Bottom strip present once
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-06, published): first render passed every check. Five numbered cards in order, four arrows, all text exact, strip once, correct icons, no logos, 16:9.
 
 ## Alt text
 Five steps: workstation presents identity, gateway extracts it, token service exchanges it for a short-lived token, policy engine checks access, backend returns only permitted data.
