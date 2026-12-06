@@ -6,6 +6,8 @@ You install and run plugins. Goal: know what you are adding and how to stay in c
 2. [Plugin anatomy](../01-plugin-anatomy.md): read "Components" so you know a plugin can contain commands, skills, hooks and MCP servers.
 3. [Marketplaces](../02-marketplaces-distribution.md): read "User flow" to add a marketplace and install a plugin.
 4. [Lifecycle](../03-lifecycle-runtime.md): read "Permissions and trust".
+5. [Skills](../05-skills.md) and [Commands](../06-commands.md): what you will actually type and what triggers on its own.
+6. [Governance and security](../10-governance-and-security.md): "What a plugin can do" and the review checklist, which also works as a personal one.
 
 ## Checklist before enabling a plugin
 - [ ] Do you know and trust the author or marketplace owner?

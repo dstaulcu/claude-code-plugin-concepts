@@ -5,6 +5,8 @@ You govern how Claude Code and its plugins are used across a team or organizatio
 1. [Glossary](../00-glossary.md)
 2. [Marketplaces](../02-marketplaces-distribution.md): "Operating a team marketplace".
 3. [Lifecycle](../03-lifecycle-runtime.md): "Permissions and trust".
+4. [Governance and security](../10-governance-and-security.md): managed settings, the two keys that matter, the listing review checklist.
+5. [Hooks](../07-hooks.md) and [MCP servers](../08-mcp-servers.md): the two components that run code, so the ones to review hardest.
 
 ## Responsibilities
 - **Policy:** decide which tools, commands and plugins are allowed, and enforce it through managed settings.

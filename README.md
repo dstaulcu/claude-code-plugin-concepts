@@ -26,6 +26,12 @@ A curated set of notes, diagrams and prompts that explain the Claude Code plugin
 2. [Marketplaces and distribution](docs/02-marketplaces-distribution.md): how plugins are listed, installed and shared inside a team.
 3. [Lifecycle and runtime](docs/03-lifecycle-runtime.md): when hooks fire, how skills trigger, what lands in context.
 4. [Agents in depth](docs/04-agents.md): subagent files, plugin restrictions, delegation, and agent vs skill vs command vs hook.
+5. [Skills in depth](docs/05-skills.md): progressive disclosure, frontmatter, writing a skill that triggers.
+6. [Commands in depth](docs/06-commands.md): saved prompts, arguments, and how commands relate to skills.
+7. [Hooks in depth](docs/07-hooks.md): defining hooks, exit codes, JSON decisions, pitfalls.
+8. [MCP servers in depth](docs/08-mcp-servers.md): bundling a server in a plugin, safety, MCP vs the other components.
+9. [Building and testing](docs/09-building-and-testing.md): the build loop, local testing, troubleshooting.
+10. [Governance and security](docs/10-governance-and-security.md): managed settings, marketplace control, a listing review checklist.
 
 > Facts here were written from working knowledge of Claude Code. Each concept doc ends with a "Verify against" list; check those against the current official docs before relying on a detail, since the plugin format changes.
 
@@ -47,6 +53,8 @@ Workflow:
 4. Store it: `pwsh tools/add-image.ps1 -Source <downloaded file> -Concept <concept-slug> -Name <name> -Embed`. This saves it as the current image (png, jpg, jpeg or webp; the format is kept), moves any previous render to `images/<concept-slug>/history/`, sets `status: done` and `generated:` in the record, rebuilds the [gallery](docs/gallery.md), and (with `-Embed`) turns the "Diagram pending" note in the doc named by `used_in` into the real embed.
 5. Note what you changed on each retry under "Iterations" in the record, and fill in `model`.
 6. Commit and push. Put `Closes #<issue>` in the commit message to close the matching issue on push (GitHub can take a few seconds to register it).
+
+Pending renders are listed in order, with prompts, in [prompts/queue.md](prompts/queue.md) (`pwsh tools/build-queue.ps1` regenerates it).
 
 The [gallery](docs/gallery.md) shows the latest render of every image next to its prompt, with links to earlier versions. `pwsh tools/build-gallery.ps1` regenerates it.
 
