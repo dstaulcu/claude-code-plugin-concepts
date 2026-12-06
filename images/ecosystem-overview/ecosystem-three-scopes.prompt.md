@@ -47,18 +47,22 @@ Column 3 — Right (Warm Neutral Gray Header & Tint):
 
 Bottom Banner:
 * A full-width light sage green bar spanning beneath all three columns with upward connector lines linking to the columns above, centered text reading "ECOSYSTEM INTEGRATION".
+
+No logos or brand marks anywhere; the title is text only.
 ```
 
 ## Must contain (check after generating)
 - [x] Three columns: User (slate blue), Developer (sage green), Administration (warm gray)
 - [x] Full-width "ECOSYSTEM INTEGRATION" banner with connector lines
-- [ ] Center column has exactly four component labels, no duplicate "PLUGIN MANIFEST"
-- [ ] Terminal window text is legible (no garbled command lines)
+- [x] Center column has exactly four component labels, no duplicate "PLUGIN MANIFEST"
+- [x] Terminal window text is legible (no garbled command lines)
 
 ## Iterations
 - v2 (2026-12-05): re-run with the tightened prompt. Fixed the duplicated "PLUGIN MANIFEST" label and the garbled terminal text; four numbered components now align with their arrows. New defect: a logo-like swirl icon appeared left of the title, which does not belong in a Claude Code graphic. Next prompt should add "no logos or brand marks anywhere, title text only".
 - v1 (2026-12-05): Layout and colours matched. Defects: center column repeated "PLUGIN MANIFEST" (second one should read "SKILLS & GUIDES" subtitle shifted up, with the four labels aligned to the four arrows); terminal window text was garbled ("jira vs h: /ask"); "Markdown for Claude" appeared under the wrong label. The prompt above was tightened to fix these, not yet re-run.
 - Content caveat: "Enterprise Policy" and "Security Auditing" are admin concepts; confirm wording against current managed-settings docs before publishing.
+- Attempts after v2, not published (2026-12-05): (a) full prompt re-run came back portrait, 768x1376, with a rebuilt layout; (b) a landscape re-run had text errors ("private" duplicated, "team" dropped, stray closing parentheses); (c) a targeted text-fix follow-up fixed some of them but introduced new typos ("Enfercing", "creare"). Each Gemini text-fix pass broke something else.
+- v3 (2026-12-05, published): v2 with the logo-like icon painted out by hand (a 49x50 px box at x172-220, y24-73 filled with the sampled background colour). A manual edit, not a Gemini render, so every word of text is v2's. The no-logo line above is now part of the prompt for any future re-run.
 
 ## Alt text
 Three-column infographic of the Claude Code ecosystem: user scope, developer scope with a plugin directory tree, and administration scope, joined by an Ecosystem Integration banner.
