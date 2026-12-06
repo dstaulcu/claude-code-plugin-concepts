@@ -242,7 +242,9 @@ Exactly four cards, each appearing once. Generous spacing and large legible text
 
 ### Which component do I need
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![Five questions each leading to a component: hook, skill, command, subagent or MCP server.](../images/plugin-anatomy/component-decision-guide.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

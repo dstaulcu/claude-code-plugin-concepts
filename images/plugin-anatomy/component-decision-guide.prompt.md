@@ -1,10 +1,10 @@
 ---
 title: Which component do I need
 concept: plugin-anatomy
-status: todo
+status: done
 order: 1
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/01-plugin-anatomy.md
 ---
@@ -30,14 +30,14 @@ Exactly five rows, each appearing once. Generous spacing and large legible text.
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly five rows, none duplicated
-- [ ] Every question and answer spelled exactly
-- [ ] Answers are in the green cards, questions in the blue cards
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly five rows, none duplicated
+- [x] Every question and answer spelled exactly
+- [x] Answers are in the green cards, questions in the blue cards
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run. Five rows, each once, all question and answer text exact, blue questions and green answers, no logos, 16:9. Cosmetic only: a faint stray glyph at the left of row 2 and a small server-rack icon beside MCP SERVER (neither carries text). Published.
 
 ## Alt text
 Five questions each leading to a component: hook, skill, command, subagent or MCP server.

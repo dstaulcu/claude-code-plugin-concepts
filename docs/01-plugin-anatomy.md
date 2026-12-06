@@ -23,9 +23,9 @@ Only `plugin.json` lives inside `.claude-plugin/`. The component folders sit at 
 
 *Prompt: [plugin-anatomy-overview.prompt.md](../images/plugin-anatomy/plugin-anatomy-overview.prompt.md)*
 
-> _Diagram pending: run the prompt ([component-decision-guide.prompt.md](../images/plugin-anatomy/component-decision-guide.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![Five questions each leading to a component: hook, skill, command, subagent or MCP server](../images/plugin-anatomy/component-decision-guide.png)
 
-<!-- ![Five questions each leading to a component: hook, skill, command, subagent or MCP server](../images/plugin-anatomy/component-decision-guide.png) -->
+*Prompt: [component-decision-guide.prompt.md](../images/plugin-anatomy/component-decision-guide.prompt.md)*
 
 Each component has its own deep dive: [skills](05-skills.md), [commands](06-commands.md), [agents](04-agents.md), [hooks](07-hooks.md), [MCP servers](08-mcp-servers.md).
 
