@@ -115,7 +115,9 @@ No logos or brand marks anywhere; the title is text only.
 
 ### Managed settings: which source applies
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![Three managed-settings sources in order of precedence delivering extraKnownMarketplaces and enabledPlugins to every machine.](../images/governance/managed-policy-precedence.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

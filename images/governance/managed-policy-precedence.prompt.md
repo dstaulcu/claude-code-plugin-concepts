@@ -1,10 +1,10 @@
 ---
 title: Managed settings: which source applies
 concept: governance
-status: todo
+status: done
 order: 6
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/10-governance-and-security.md
 ---
@@ -33,14 +33,14 @@ Exactly three stacked cards and exactly one right card. Generous spacing and lar
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly three stacked cards in order and one right card
-- [ ] Both monospace key names and the filename spelled exactly
-- [ ] The vertical label appears once
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly three stacked cards in order and one right card
+- [x] Both monospace key names and the filename spelled exactly
+- [x] The vertical label appears once
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run. Three stacked source cards in order, one right card, vertical label once, both key names and the filename exact, no logos, 16:9. Content caveat: the precedence rule it states ("first source that delivers a policy applies") comes from search results, not the full official page, and is listed under Verify against in docs/10-governance-and-security.md; re-check it and re-render if the rule differs. Published.
 
 ## Alt text
 Three managed-settings sources in order of precedence delivering extraKnownMarketplaces and enabledPlugins to every machine.

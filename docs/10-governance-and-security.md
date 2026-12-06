@@ -2,9 +2,9 @@
 
 For administrators: how to decide which plugins and marketplaces an organisation allows, how that policy reaches every machine, and what to review before a plugin is listed. This is the "Administration scope" in the [ecosystem overview](../README.md).
 
-> _Diagram pending: run the prompt ([managed-policy-precedence.prompt.md](../images/governance/managed-policy-precedence.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![Managed settings sources and which applies first, delivering policy to every machine](../images/governance/managed-policy-precedence.png)
 
-<!-- ![Managed settings sources and which applies first, delivering policy to every machine](../images/governance/managed-policy-precedence.png) -->
+*Prompt: [managed-policy-precedence.prompt.md](../images/governance/managed-policy-precedence.prompt.md)*
 
 ## What a plugin can do
 
