@@ -1,9 +1,9 @@
 ---
 title: Subagent delegation
 concept: agents
-status: todo
+status: done
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/04-agents.md
 ---
@@ -35,14 +35,14 @@ Exactly two large cards and exactly three small cards, each appearing once. Gene
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly two large cards and exactly three small cards, none duplicated
-- [ ] Every quoted word spelled exactly, no stray punctuation
-- [ ] Arrow 1 points left to right, arrow 2 right to left, each labelled
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly two large cards and exactly three small cards, none duplicated
+- [x] Every quoted word spelled exactly, no stray punctuation
+- [x] Arrow 1 points left to right, arrow 2 right to left, each labelled
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run. Two large cards and three small cards, quoted text exact, both arrows correctly directed and labelled, no logos, 16:9. Published.
 
 ## Alt text
 Diagram of a main conversation delegating a task to a subagent that has its own context, prompt and tools, and getting a summary back.

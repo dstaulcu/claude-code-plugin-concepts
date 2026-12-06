@@ -2,9 +2,9 @@
 
 A **subagent** is a specialist that Claude delegates a task to. It runs in its own context window with its own system prompt and its own tool list, does the work, and hands a result back to the main conversation. In a plugin, subagents are Markdown files in `agents/`.
 
-> _Diagram pending: run the prompt ([subagent-delegation.prompt.md](../images/agents/subagent-delegation.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![Main conversation delegates a task to a subagent with its own context and tools, and gets a summary back](../images/agents/subagent-delegation.png)
 
-<!-- ![Main conversation delegates a task to a subagent with its own context and tools, and gets a summary back](../images/agents/subagent-delegation.png) -->
+*Prompt: [subagent-delegation.prompt.md](../images/agents/subagent-delegation.prompt.md)*
 
 ## Why use one
 
