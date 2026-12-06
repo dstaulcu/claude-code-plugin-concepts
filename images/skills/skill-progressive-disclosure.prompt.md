@@ -1,10 +1,10 @@
 ---
 title: How a skill loads
 concept: skills
-status: todo
+status: done
 order: 2
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/05-skills.md
 ---
@@ -32,14 +32,14 @@ Exactly three cards, each appearing once. Generous spacing and large legible tex
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly three cards in order, two labelled arrows
-- [ ] Every quoted word spelled exactly
-- [ ] The closing line appears once, below the cards
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly three cards in order, two labelled arrows
+- [x] Every quoted word spelled exactly
+- [x] The closing line appears once, below the cards
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run. Three cards in order, both arrows labelled, all quoted text exact, closing line once, no logos, 16:9. Each level title is split across the card header ("LEVEL N:") and the body ("ALWAYS IN CONTEXT" etc.), which reads correctly. Published.
 
 ## Alt text
 A skill loads in three levels: name and description always, the body when the task matches, and files only if referenced.

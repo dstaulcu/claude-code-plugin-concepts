@@ -284,7 +284,9 @@ Create a clean, modern technical diagram on a warm off-white background with fla
 
 ### How a skill loads
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![A skill loads in three levels: name and description always, the body when the task matches, and files only if referenced.](../images/skills/skill-progressive-disclosure.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

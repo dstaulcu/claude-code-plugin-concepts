@@ -2,9 +2,9 @@
 
 A **skill** is a folder of instructions (and optionally scripts and reference files) that Claude loads when a task calls for it. It is the main way to give Claude reusable know-how without spending context on it all the time.
 
-> _Diagram pending: run the prompt ([skill-progressive-disclosure.prompt.md](../images/skills/skill-progressive-disclosure.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![A skill loads in three levels: description always, body when matched, files only if referenced](../images/skills/skill-progressive-disclosure.png)
 
-<!-- ![A skill loads in three levels: description always, body when matched, files only if referenced](../images/skills/skill-progressive-disclosure.png) -->
+*Prompt: [skill-progressive-disclosure.prompt.md](../images/skills/skill-progressive-disclosure.prompt.md)*
 
 ## Layout
 
