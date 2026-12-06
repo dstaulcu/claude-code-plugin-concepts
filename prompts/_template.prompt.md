@@ -16,11 +16,16 @@ One sentence: what should a viewer understand from this picture?
 ## Prompt
 ```text
 <paste the exact prompt sent to Gemini>
+
+No logos or brand marks anywhere. No text other than what is quoted above.
 ```
 
 ## Must contain (check after generating)
+- [ ] exactly N items, each once (number them in the prompt)
+- [ ] every quoted word spelled exactly, no stray punctuation
+- [ ] no logos or brand marks, no extra text
+- [ ] aspect ratio matches the other diagrams
 - [ ] element 1
-- [ ] element 2
 
 ## Iterations
 - v1 (YYYY-MM-DD): what was generated, what was wrong, what the next prompt changed.
