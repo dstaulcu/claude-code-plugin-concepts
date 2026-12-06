@@ -19,12 +19,13 @@ Create a clean, modern technical diagram on a warm off-white background with fla
 ```
 
 ## Must contain
-- [ ] Manifest shown inside `.claude-plugin/`, other folders at plugin root (missing in v2; see Iterations)
+- [x] Manifest shown inside `.claude-plugin/`, other folders at plugin root
 - [x] Exactly five component cards, spelled correctly
 
 ## Iterations
 - v1 (2026-12-05): six cards instead of five; `agents/ — Subagents (isolated context)` appeared twice. Not published (#2 closed, retry tracked in #5).
 - v2 (2026-12-05): follow-up prompt in the same chat: "Keep the exact same style, colours, icons and the central folder. Fix one error: there must be exactly FIVE component cards... Delete the duplicate. Arrange the five evenly around the folder with a thin connecting line from each." Result: exactly five cards, each once, spelled correctly, no logos. Side effect: the `.claude-plugin/plugin.json` "Manifest (required)" box inside the folder was dropped. Published as is; the manifest is covered in the doc text. To restore it, re-run with "Inside the my-plugin folder, add a small box reading .claude-plugin/plugin.json and Manifest (required)".
+- v3 (2026-12-05): follow-up asking to restore the manifest box inside the folder. Result: exactly five cards, each once and spelled correctly; `.claude-plugin/plugin.json` with "Manifest (required)" is back inside the my-plugin folder; no logos, 16:9. Published.
 
 ## Alt text
-A plugin folder named my-plugin with five component cards around it: commands, skills, agents, hooks and MCP servers.
+A plugin folder named my-plugin containing its .claude-plugin/plugin.json manifest, with five component cards around it: commands, skills, agents, hooks and MCP servers.

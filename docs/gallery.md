@@ -108,9 +108,11 @@ Keep generous spacing, large legible text, and consistent icon style. Do not add
 
 ### Plugin anatomy overview
 
-![A plugin folder named my-plugin with five component cards around it: commands, skills, agents, hooks and MCP servers.](../images/plugin-anatomy/plugin-anatomy-overview.png)
+![A plugin folder named my-plugin containing its .claude-plugin/plugin.json manifest, with five component cards around it: commands, skills, agents, hooks and MCP servers.](../images/plugin-anatomy/plugin-anatomy-overview.png)
 
 *Rendered: Gemini, 2026-12-05*
+
+Earlier versions: [20261205-115527](../images/plugin-anatomy/history/plugin-anatomy-overview-20261205-115527.png)
 
 <details><summary>Prompt</summary>
 

@@ -19,7 +19,7 @@ my-plugin/
 
 Only `plugin.json` lives inside `.claude-plugin/`. The component folders sit at the plugin root, not inside it.
 
-![Plugin folder with five component cards around it: commands, skills, agents, hooks and MCP servers](../images/plugin-anatomy/plugin-anatomy-overview.png)
+![A plugin folder containing its plugin.json manifest, with five component cards around it: commands, skills, agents, hooks and MCP servers](../images/plugin-anatomy/plugin-anatomy-overview.png)
 
 *Prompt: [plugin-anatomy-overview.prompt.md](../images/plugin-anatomy/plugin-anatomy-overview.prompt.md)*
 
