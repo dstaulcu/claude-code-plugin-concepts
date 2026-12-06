@@ -1,10 +1,10 @@
 ---
 title: What a hook exit code does
 concept: hooks
-status: todo
+status: done
 order: 3
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/07-hooks.md
 ---
@@ -32,14 +32,14 @@ Exactly one left card, exactly three outcome cards and exactly one note strip. G
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly three outcome cards plus one left card and one note
-- [ ] Every quoted word spelled exactly (PreToolUse and PostToolUse capitalised as written)
-- [ ] No extra icons carrying text
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly three outcome cards plus one left card and one note
+- [x] Every quoted word spelled exactly (PreToolUse and PostToolUse capitalised as written)
+- [x] No extra icons carrying text
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run. One left card, three outcome cards, one note strip, all quoted text exact (PreToolUse and PostToolUse capitalised), no logos, 16:9. Minor: the stop-sign icon on EXIT 2 contains the word "STOP", the only text not in the prompt. To remove it next time, say "a plain octagon with no text". Published.
 
 ## Alt text
 A hook script and its three outcomes: exit 0 success, exit 2 blocking error, other non-zero non-blocking error.

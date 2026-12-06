@@ -140,7 +140,9 @@ Exactly three stacked cards and exactly one right card. Generous spacing and lar
 
 ### What a hook exit code does
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![A hook script and its three outcomes: exit 0 success, exit 2 blocking error, other non-zero non-blocking error.](../images/hooks/hook-exit-codes.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

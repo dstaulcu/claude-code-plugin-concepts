@@ -2,9 +2,9 @@
 
 A **hook** is a command (or other handler) that Claude Code runs automatically on a lifecycle event. Unlike a prompt, it is deterministic: if the event happens, the hook runs. For where events sit in a session, see [Lifecycle and runtime](03-lifecycle-runtime.md).
 
-> _Diagram pending: run the prompt ([hook-exit-codes.prompt.md](../images/hooks/hook-exit-codes.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![What a hook's exit code does: success, blocking error, or non-blocking error](../images/hooks/hook-exit-codes.png)
 
-<!-- ![What a hook's exit code does: success, blocking error, or non-blocking error](../images/hooks/hook-exit-codes.png) -->
+*Prompt: [hook-exit-codes.prompt.md](../images/hooks/hook-exit-codes.prompt.md)*
 
 ## Defining a hook in a plugin
 
