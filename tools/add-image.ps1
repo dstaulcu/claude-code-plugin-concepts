@@ -56,7 +56,7 @@ if ($Embed) {
   $doc = if ($used) { Join-Path $repo $used } else { '' }
   if (-not $doc -or -not (Test-Path $doc)) { Write-Warning "used_in not set or file missing ('$used'); embed by hand." }
   else {
-    $d = Get-Content $doc -Raw -Encoding utf8
+    $d = Get-Content $doc -Raw -Encoding utf8; $orig = $d
     $c = [regex]::Escape($Concept); $n = [regex]::Escape($Name)
     $pending = "(?m)> _Diagram pending:[^\r\n]*\r?\n\r?\n<!-- !\[([^\]]*)\]\(\.\./images/$c/$n\.[a-z]+\) -->"
     $existing = "\(\.\./images/$c/$n\.(png|jpg|jpeg|webp)\)"
@@ -68,7 +68,7 @@ if ($Embed) {
       $d = [regex]::Replace($d, $existing, "($link)")
       Write-Host "embed updated  -> $used"
     } else { Write-Warning "No pending note or embed for $Name in $used; embed by hand." }
-    [IO.File]::WriteAllText($doc, $d, [Text.UTF8Encoding]::new($false))
+    if ($d -ne $orig) { [IO.File]::WriteAllText($doc, $d, [Text.UTF8Encoding]::new($false)) }
   }
 } else {
   Write-Host "Reminder: embed images/$Concept/$Name$ext in the doc named by used_in (or re-run with -Embed)."
