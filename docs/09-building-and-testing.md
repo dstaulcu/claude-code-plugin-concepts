@@ -2,9 +2,9 @@
 
 A short loop from an empty folder to something your team can install.
 
-> _Diagram pending: run the prompt ([plugin-dev-loop.prompt.md](../images/building-and-testing/plugin-dev-loop.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![The plugin build loop: edit, run, validate, try in a marketplace, release](../images/building-and-testing/plugin-dev-loop.png)
 
-<!-- ![The plugin build loop: edit, run, validate, try in a marketplace, release](../images/building-and-testing/plugin-dev-loop.png) -->
+*Prompt: [plugin-dev-loop.prompt.md](../images/building-and-testing/plugin-dev-loop.prompt.md)*
 
 ## The loop
 

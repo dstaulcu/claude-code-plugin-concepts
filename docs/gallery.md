@@ -38,7 +38,9 @@ Exactly two large cards and exactly three small cards, each appearing once. Gene
 
 ### The plugin build loop
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![A loop of five steps: edit, run, validate, try in a marketplace, and release, then repeat.](../images/building-and-testing/plugin-dev-loop.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

@@ -1,10 +1,10 @@
 ---
 title: The plugin build loop
 concept: building-and-testing
-status: todo
+status: done
 order: 5
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/09-building-and-testing.md
 ---
@@ -30,14 +30,14 @@ Exactly five cards, each appearing once. Generous spacing and large legible text
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly five numbered cards in order, return arrow labelled "repeat"
-- [ ] All three monospace commands spelled exactly
-- [ ] No extra text
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly five numbered cards in order, return arrow labelled "repeat"
+- [x] All three monospace commands spelled exactly
+- [x] No extra text
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run. Five numbered cards in order, four arrows, "repeat" return arrow from card 5 to card 1, all three commands exact, no logos, 16:9. Cosmetic: the commands wrap across lines and the trailing "." in card 2 sits alone on its own line. Published.
 
 ## Alt text
 A loop of five steps: edit, run, validate, try in a marketplace, and release, then repeat.
