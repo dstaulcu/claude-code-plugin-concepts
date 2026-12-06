@@ -113,25 +113,34 @@ No logos or brand marks anywhere; the title is text only.
 
 ## enterprise-architecture
 
-### Enterprise reference architecture: four planes
+### Enterprise reference architecture
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![Enterprise reference architecture: a central git repo supplies plugins to the workstation, whose requests pass a trust boundary holding an MCP gateway, token service and policy engine before reaching the backends, under an enterprise policy banner.](../images/enterprise-architecture/enterprise-architecture-planes.png)
+
+*Rendered: Gemini, 2026-12-06*
+
+Earlier versions: [20261206-175523](../images/enterprise-architecture/history/enterprise-architecture-planes-20261206-175523.png)
 
 <details><summary>Prompt</summary>
 
 ```text
-Create a clean, modern technical infographic titled "ENTERPRISE REFERENCE ARCHITECTURE" on a warm off-white background, using rounded rectangular cards, flat vector icons, clean bold sans-serif typography, and subtle connecting arrows. Use the same muted palette throughout: slate blue, sage green and warm neutral gray, with a darker warm taupe as the fourth colour. Render every word of text exactly as written below. Short text only. Aspect ratio 16:9, wide landscape.
+Create a clean, modern architecture diagram titled "ENTERPRISE REFERENCE ARCHITECTURE" on a warm off-white background. Use rounded cards, flat vector icons, clean bold sans-serif text, and clear arrows with short labels. Palette: slate blue, sage green, warm neutral gray, and a darker warm taupe. Render every word exactly as written. Short text only. Aspect ratio 16:9, wide landscape.
 
-LAYOUT: four equal columns left to right, with a thin double-headed arrow between each neighbouring pair, and one full-width banner along the bottom.
+TOP BANNER, full width under the title, warm taupe: "ENTERPRISE POLICY: managed settings on every workstation". A thin line runs from the banner down into the top of the WORKSTATION zone (not to any other card).
 
-COLUMN 1 (slate blue header): "1. CLIENT WORKSTATION", subtitle "User scope". Three cards: "Claude Code CLI", "Local cache: skills and subagents", "PreToolUse hook".
-COLUMN 2 (sage green header): "2. CENTRAL DISTRIBUTION", subtitle "Developer scope". Three cards: "Central git repo", "marketplace.json" (monospace), "Code owner review".
-COLUMN 3 (warm gray header): "3. SECURE GATEWAY", subtitle "Admin scope". Two cards: "MCP gateway and API proxy", "mTLS terminated".
-COLUMN 4 (warm taupe header): "4. IDENTITY AND POLICY", subtitle "Admin scope". Three cards: "Token service", "Directory and policy engine", "Target backends".
+LAYOUT: three zones from left to right, with one card above the left zone.
 
-BOTTOM BANNER: "ENTERPRISE POLICY: managed settings on every client".
+ZONE 1, left, slate blue outline, zone label "WORKSTATION". One large card "Claude Code" with two small lines under it: "Skills and subagents" and "PreToolUse hook".
 
-Exactly four columns. Columns 1, 2 and 4 have exactly three cards each; column 3 has exactly two cards. Each card appears once. Generous spacing and large legible text. No logos or brand marks anywhere. No text other than what is quoted above.
+ABOVE ZONE 1: a sage green card "CENTRAL GIT REPO" with one small monospace line "marketplace.json". A downward arrow from this card into the WORKSTATION zone, labelled "plugins".
+
+ZONE 2, centre, drawn with a dashed warm taupe boundary, zone label "TRUST BOUNDARY". Three cards stacked top to bottom: "MCP GATEWAY" with the small line "terminates mTLS", then "TOKEN SERVICE", then "POLICY ENGINE". A short arrow from MCP GATEWAY down to TOKEN SERVICE labelled "exchange", and a short arrow from MCP GATEWAY down to POLICY ENGINE labelled "check".
+
+ZONE 3, right, sage green outline, zone label "BACKENDS". One large card "DATA AND APIS".
+
+MAIN ARROWS: from the Claude Code card to the MCP GATEWAY card, labelled "request with identity". From the MCP GATEWAY card to the DATA AND APIS card, labelled "scoped request".
+
+Exactly six cards, three zone labels, one banner and five arrow labels (plugins, request with identity, exchange, check, scoped request). Each appears once. Generous spacing, large legible text, arrows clearly connecting the cards. No logos or brand marks anywhere. No text other than what is quoted above.
 ```
 
 </details>

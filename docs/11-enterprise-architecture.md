@@ -4,9 +4,9 @@ A reference pattern for organisations that want Claude Code skills, subagents an
 
 > This is a **design pattern**, not a product feature. Some parts are Claude Code features (marketplaces, managed settings, hooks, MCP). The rest (gateway, token service, directory, policy engine) is infrastructure your organisation builds or buys. The table below marks which is which.
 
-> _Diagram pending: run the prompt ([enterprise-architecture-planes.prompt.md](../images/enterprise-architecture/enterprise-architecture-planes.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![Enterprise reference architecture: a central git repo supplies plugins to the workstation, whose requests cross a trust boundary (MCP gateway, token service, policy engine) to the backends, under an enterprise policy banner](../images/enterprise-architecture/enterprise-architecture-planes.png)
 
-<!-- ![Four planes of an enterprise Claude Code deployment: workstation, central distribution, secure gateway, identity and policy](../images/enterprise-architecture/enterprise-architecture-planes.png) -->
+*Prompt: [enterprise-architecture-planes.prompt.md](../images/enterprise-architecture/enterprise-architecture-planes.prompt.md)*
 
 ## The four planes
 
@@ -17,7 +17,7 @@ A reference pattern for organisations that want Claude Code skills, subagents an
 | **3. Secure gateway** | Administrator | An MCP gateway or API proxy that terminates mutual TLS and extracts the caller's identity | Your infrastructure. Claude Code is the client. |
 | **4. Identity and policy** | Administrator | A token service, a directory (for example LDAP), a policy engine for fine-grained access rules, and the target backends | Your infrastructure. |
 
-A banner across the bottom: **enterprise policy** enforces the client settings (see below) so users cannot bypass the pattern.
+The diagram groups these into three zones: the workstation (plane 1), a trust boundary holding the gateway, token service and policy engine (planes 3 and 4), and the backends, with the central repo (plane 2) supplying plugins. The banner across the top is **enterprise policy**: managed settings on every workstation (see below) so users cannot bypass the pattern.
 
 ## How a tool call is authenticated
 
