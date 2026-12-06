@@ -21,7 +21,7 @@ The diagram groups these into three zones: the workstation (plane 1), a trust bo
 
 ## How a tool call is authenticated
 
-![How a tool call is authenticated: workstation identity, gateway, token exchange, policy check, scoped data](../images/enterprise-architecture/enterprise-token-flow.png)
+![How a tool call is authenticated: the gateway exchanges the workstation's certificate for a short-lived token, checks policy, then makes a scoped request to the backend](../images/enterprise-architecture/enterprise-token-flow.png)
 
 *Prompt: [enterprise-token-flow.prompt.md](../images/enterprise-architecture/enterprise-token-flow.prompt.md)*
 

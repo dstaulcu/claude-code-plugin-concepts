@@ -151,6 +151,8 @@ Exactly six cards, three zone labels, one banner and five arrow labels (plugins,
 
 *Rendered: Gemini, 2026-12-06*
 
+Earlier versions: [20261206-175855](../images/enterprise-architecture/history/enterprise-token-flow-20261206-175855.png)
+
 <details><summary>Prompt</summary>
 
 ```text
