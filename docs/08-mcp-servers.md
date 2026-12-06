@@ -40,6 +40,10 @@ or inline under `mcpServers` in `plugin.json`. The manifest field can also point
 
 MCP tools are *capabilities*; skills and agents are *how to use them*. A good pairing is an MCP server for the system plus a skill that teaches Claude your team's conventions for using it.
 
+## Authentication
+
+How a server authenticates callers is a design decision outside the plugin file. For an enterprise pattern with a gateway, short-lived tokens and policy checks, see [Enterprise architecture](11-enterprise-architecture.md).
+
 ## Safety
 
 - An MCP server runs code with your permissions and may reach the network. Review it as you would any dependency.

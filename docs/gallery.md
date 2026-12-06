@@ -111,6 +111,55 @@ No logos or brand marks anywhere; the title is text only.
 
 </details>
 
+## enterprise-architecture
+
+### Enterprise reference architecture: four planes
+
+_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+
+<details><summary>Prompt</summary>
+
+```text
+Create a clean, modern technical infographic titled "ENTERPRISE REFERENCE ARCHITECTURE" on a warm off-white background, using rounded rectangular cards, flat vector icons, clean bold sans-serif typography, and subtle connecting arrows. Use the same muted palette throughout: slate blue, sage green and warm neutral gray, with a darker warm taupe as the fourth colour. Render every word of text exactly as written below. Short text only. Aspect ratio 16:9, wide landscape.
+
+LAYOUT: four equal columns left to right, with a thin double-headed arrow between each neighbouring pair, and one full-width banner along the bottom.
+
+COLUMN 1 (slate blue header): "1. CLIENT WORKSTATION", subtitle "User scope". Three cards: "Claude Code CLI", "Local cache: skills and subagents", "PreToolUse hook".
+COLUMN 2 (sage green header): "2. CENTRAL DISTRIBUTION", subtitle "Developer scope". Three cards: "Central git repo", "marketplace.json" (monospace), "Code owner review".
+COLUMN 3 (warm gray header): "3. SECURE GATEWAY", subtitle "Admin scope". Two cards: "MCP gateway and API proxy", "mTLS terminated".
+COLUMN 4 (warm taupe header): "4. IDENTITY AND POLICY", subtitle "Admin scope". Three cards: "Token service", "Directory and policy engine", "Target backends".
+
+BOTTOM BANNER: "ENTERPRISE POLICY: managed settings on every client".
+
+Exactly four columns. Columns 1, 2 and 4 have exactly three cards each; column 3 has exactly two cards. Each card appears once. Generous spacing and large legible text. No logos or brand marks anywhere. No text other than what is quoted above.
+```
+
+</details>
+
+### How a tool call is authenticated
+
+_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+
+<details><summary>Prompt</summary>
+
+```text
+Create a clean, modern technical infographic titled "HOW A TOOL CALL IS AUTHENTICATED" on a warm off-white background, using rounded rectangular cards, flat vector icons, clean bold sans-serif typography, and subtle connecting arrows. Use the same muted palette throughout: slate blue, sage green and warm neutral gray, with a darker warm taupe as the fourth colour. Render every word of text exactly as written below. Short text only. Aspect ratio 16:9, wide landscape.
+
+LAYOUT: exactly five equal cards in a row, left to right, joined by four arrows, with one strip underneath.
+
+CARD 1 (slate blue header): "1. WORKSTATION". Icon: a laptop. Line: "Presents certificate or SSO identity".
+CARD 2 (warm gray header): "2. GATEWAY". Icon: a gate. Line: "Extracts the user identity".
+CARD 3 (warm taupe header): "3. TOKEN SERVICE". Icon: a key. Line: "Exchanges it for a short-lived token".
+CARD 4 (warm taupe header): "4. POLICY ENGINE". Icon: a shield with a check mark. Line: "Checks access rules for this user".
+CARD 5 (sage green header): "5. BACKEND". Icon: a database. Line: "Returns only data this user may see".
+
+BOTTOM STRIP: "The client never holds a backend credential".
+
+Exactly five cards, each appearing once. Generous spacing and large legible text. No logos or brand marks anywhere. No text other than what is quoted above.
+```
+
+</details>
+
 ## governance
 
 ### Managed settings: which source applies

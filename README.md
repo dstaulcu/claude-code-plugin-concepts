@@ -32,6 +32,7 @@ A curated set of notes, diagrams and prompts that explain the Claude Code plugin
 8. [MCP servers in depth](docs/08-mcp-servers.md): bundling a server in a plugin, safety, MCP vs the other components.
 9. [Building and testing](docs/09-building-and-testing.md): the build loop, local testing, troubleshooting.
 10. [Governance and security](docs/10-governance-and-security.md): managed settings, marketplace control, a listing review checklist.
+11. [Enterprise architecture](docs/11-enterprise-architecture.md): a reference pattern for central distribution and authenticated tool calls.
 
 > Facts here were written from working knowledge of Claude Code. Each concept doc ends with a "Verify against" list; check those against the current official docs before relying on a detail, since the plugin format changes.
 

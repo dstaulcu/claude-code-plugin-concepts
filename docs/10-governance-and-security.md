@@ -40,6 +40,10 @@ An allowlist and blocklist for where plugins may come from (`strictKnownMarketpl
 - [ ] Tool allowlists are as narrow as the task allows.
 - [ ] Version is pinned and bumped on change; there is a rollback plan (set `enabledPlugins` to `false`).
 
+## Authentication and central distribution
+
+For a fuller pattern that ties every tool call to a user identity (gateway, token exchange, policy engine) and distributes plugins from one repo, see [Enterprise architecture](11-enterprise-architecture.md).
+
 ## Auditing
 
 Decide what you need to see: which plugins are enabled where, which versions, and what they did. Check the current documentation for the usage and telemetry options available to your plan, then record the decision here.

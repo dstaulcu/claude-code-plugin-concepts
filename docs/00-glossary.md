@@ -15,4 +15,5 @@ Short definitions. Details live in the concept docs.
 | **Install scope** | Where an installed plugin is enabled: user-wide, per project (shared via the repo's settings), or local to one checkout. |
 | **`${CLAUDE_PLUGIN_ROOT}`** | Variable that resolves to the plugin's install directory, used in hook and MCP commands so paths work wherever the plugin lands. |
 | **Trust** | Plugins can run code (hooks, MCP servers, scripts). Installing one means trusting its author. See [Governance and security](10-governance-and-security.md). |
+| **MCP gateway** | A server in front of backends that terminates the caller's connection, extracts their identity and exchanges it for a short-lived token. An enterprise pattern, not a Claude Code feature. See [Enterprise architecture](11-enterprise-architecture.md). |
 | **Managed settings** | Organisation-set configuration (admin console, device management or a file) that users cannot override, for example which marketplaces and plugins are allowed. See [Governance and security](10-governance-and-security.md). |
