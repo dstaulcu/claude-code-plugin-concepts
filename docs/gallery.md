@@ -221,7 +221,9 @@ Keep generous spacing, large legible text, and consistent icon style. Do not add
 
 ### How a plugin brings an MCP server
 
-_Image pending; run the prompt below in Gemini, then `tools/add-image.ps1`._
+![Four steps: a plugin with .mcp.json, the plugin enabled, the MCP server running, and Claude calling its tools.](../images/mcp-servers/mcp-plugin-wiring.png)
+
+*Rendered: Gemini, 2026-12-05*
 
 <details><summary>Prompt</summary>
 

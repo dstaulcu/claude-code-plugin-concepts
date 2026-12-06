@@ -2,9 +2,9 @@
 
 An **MCP server** (Model Context Protocol) exposes tools, data or prompts to Claude. A plugin can bundle one, so installing the plugin also gives Claude live access to a system, such as a ticket tracker, a database or an internal API.
 
-> _Diagram pending: run the prompt ([mcp-plugin-wiring.prompt.md](../images/mcp-servers/mcp-plugin-wiring.prompt.md)) in Gemini, store it with `tools/add-image.ps1 -Embed`._
+![How a plugin brings an MCP server: .mcp.json, auto-start on enable, Claude calls its tools](../images/mcp-servers/mcp-plugin-wiring.png)
 
-<!-- ![How a plugin brings an MCP server: .mcp.json, auto-start on enable, Claude calls its tools](../images/mcp-servers/mcp-plugin-wiring.png) -->
+*Prompt: [mcp-plugin-wiring.prompt.md](../images/mcp-servers/mcp-plugin-wiring.prompt.md)*
 
 ## Declaring one in a plugin
 

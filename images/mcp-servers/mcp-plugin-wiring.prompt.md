@@ -1,10 +1,10 @@
 ---
 title: How a plugin brings an MCP server
 concept: mcp-servers
-status: todo
+status: done
 order: 4
 model: Gemini
-generated:
+generated: 2026-12-05
 aspect: 16:9
 used_in: docs/08-mcp-servers.md
 ---
@@ -31,14 +31,14 @@ Exactly four cards, each appearing once. Generous spacing and large legible text
 ```
 
 ## Must contain (check after generating)
-- [ ] Exactly four numbered cards in order
-- [ ] Both bottom strip items present and spelled exactly, including ${CLAUDE_PLUGIN_ROOT}
-- [ ] No extra text
-- [ ] No logos or brand marks, no extra text
-- [ ] 16:9 landscape, same palette as the other diagrams
+- [x] Exactly four numbered cards in order
+- [x] Both bottom strip items present and spelled exactly, including ${CLAUDE_PLUGIN_ROOT}
+- [x] No extra text
+- [x] No logos or brand marks, no extra text
+- [x] 16:9 landscape, same palette as the other diagrams
 
 ## Iterations
-- (none yet)
+- v1 (2026-12-05): matched the prompt on the first run. Four numbered cards in order, three arrows, all quoted text exact including ${CLAUDE_PLUGIN_ROOT} and /mcp, no logos, 16:9. Published.
 
 ## Alt text
 Four steps: a plugin with .mcp.json, the plugin enabled, the MCP server running, and Claude calling its tools.
