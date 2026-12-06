@@ -42,7 +42,7 @@ Only `plugin.json` lives inside `.claude-plugin/`. The component folders sit at 
 |---|---|---|---|
 | Command | `commands/review.md` | A saved prompt, with optional arguments and frontmatter (allowed tools, description) | The user types `/review` |
 | Skill | `skills/pdf/SKILL.md` | Instructions plus optional files, selected by its `description` | Claude, when the task matches; or the user |
-| Subagent | `agents/security-reviewer.md` | A specialist with its own system prompt, tools and context | Claude delegates, or the user asks |
+| Subagent ([in depth](04-agents.md)) | `agents/security-reviewer.md` | A specialist with its own system prompt, tools and context | Claude delegates, or the user asks |
 | Hook | `hooks/hooks.json` | A shell command bound to a lifecycle event | The harness, automatically |
 | MCP server | `.mcp.json` | A tool/data server Claude can call | Claude, as a tool call |
 

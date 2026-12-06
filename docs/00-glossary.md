@@ -8,7 +8,7 @@ Short definitions. Details live in the concept docs.
 | **Manifest** (`plugin.json`) | The plugin's metadata file, in `.claude-plugin/`. Name, version, description, author, and optional paths to components. |
 | **Slash command** | A Markdown file in `commands/` that becomes `/command-name` (namespaced by plugin name when needed). A saved prompt with optional arguments. |
 | **Skill** | A folder with a `SKILL.md` whose description tells Claude when to load it. Claude invokes it on its own when the task matches, or the user can call it. |
-| **Subagent** (agent) | A Markdown file in `agents/` defining a specialist with its own prompt, tool allowlist and context window. |
+| **Subagent** (agent) | A Markdown file in `agents/` defining a specialist with its own prompt, tool allowlist and context window. See [Agents in depth](04-agents.md). |
 | **Hook** | A command that Claude Code runs on a lifecycle event (for example before a tool call or at session start). Deterministic, unlike a prompt. See [Lifecycle](03-lifecycle-runtime.md). |
 | **MCP server** | A Model Context Protocol server that exposes tools or data to Claude. A plugin can ship its configuration in `.mcp.json`. |
 | **Marketplace** | A catalog (`.claude-plugin/marketplace.json`) listing plugins and where to fetch each. Hosted in a git repo or any reachable location. See [Marketplaces](02-marketplaces-distribution.md). |

@@ -25,6 +25,7 @@ A curated set of notes, diagrams and prompts that explain the Claude Code plugin
 1. [Plugin anatomy](docs/01-plugin-anatomy.md): what a plugin is made of and how the parts fit.
 2. [Marketplaces and distribution](docs/02-marketplaces-distribution.md): how plugins are listed, installed and shared inside a team.
 3. [Lifecycle and runtime](docs/03-lifecycle-runtime.md): when hooks fire, how skills trigger, what lands in context.
+4. [Agents in depth](docs/04-agents.md): subagent files, plugin restrictions, delegation, and agent vs skill vs command vs hook.
 
 > Facts here were written from working knowledge of Claude Code. Each concept doc ends with a "Verify against" list; check those against the current official docs before relying on a detail, since the plugin format changes.
 
