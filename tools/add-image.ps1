@@ -6,13 +6,16 @@
   Copies -Source to images/<Concept>/<Name>.<ext> (png, jpg, jpeg or webp; the source's format is kept).
   If a current image already exists it is moved to images/<Concept>/history/<Name>-<timestamp>.<ext> first.
   Sets status: done and generated: today in the prompt record, then rebuilds docs/gallery.md.
+  With -Embed, also turns the "Diagram pending" note for this image into a real embed in the doc named
+  by used_in (or updates the extension of an existing embed).
 .EXAMPLE
   pwsh tools/add-image.ps1 -Source ~/Downloads/Gemini_Generated.png -Concept ecosystem-overview -Name ecosystem-three-scopes
 #>
 param(
   [Parameter(Mandatory)][string]$Source,
   [Parameter(Mandatory)][string]$Concept,
-  [Parameter(Mandatory)][string]$Name
+  [Parameter(Mandatory)][string]$Name,
+  [switch]$Embed
 )
 $ErrorActionPreference = 'Stop'
 $exts = '.png', '.jpg', '.jpeg', '.webp'
@@ -47,4 +50,26 @@ $t = [regex]::Replace($t, '(?m)^generated:.*$', "generated: $(Get-Date -Format '
 [IO.File]::WriteAllText($record, $t, [Text.UTF8Encoding]::new($false))
 
 & (Join-Path $PSScriptRoot 'build-gallery.ps1')
-Write-Host "Reminder: embed images/$Concept/$Name$ext in the doc named by used_in (see README workflow, step 5)."
+
+if ($Embed) {
+  $used = [regex]::Match($t, '(?m)^used_in:[ \t]*(\S+)').Groups[1].Value
+  $doc = if ($used) { Join-Path $repo $used } else { '' }
+  if (-not $doc -or -not (Test-Path $doc)) { Write-Warning "used_in not set or file missing ('$used'); embed by hand." }
+  else {
+    $d = Get-Content $doc -Raw -Encoding utf8
+    $c = [regex]::Escape($Concept); $n = [regex]::Escape($Name)
+    $pending = "(?m)> _Diagram pending:[^\r\n]*\r?\n\r?\n<!-- !\[([^\]]*)\]\(\.\./images/$c/$n\.[a-z]+\) -->"
+    $existing = "\(\.\./images/$c/$n\.(png|jpg|jpeg|webp)\)"
+    $link = "../images/$Concept/$Name$ext"
+    if ($d -match $pending) {
+      $d = [regex]::Replace($d, $pending, { param($m) "![$($m.Groups[1].Value)]($link)`n`n*Prompt: [$Name.prompt.md](../images/$Concept/$Name.prompt.md)*" })
+      Write-Host "embedded       -> $used"
+    } elseif ($d -match $existing) {
+      $d = [regex]::Replace($d, $existing, "($link)")
+      Write-Host "embed updated  -> $used"
+    } else { Write-Warning "No pending note or embed for $Name in $used; embed by hand." }
+    [IO.File]::WriteAllText($doc, $d, [Text.UTF8Encoding]::new($false))
+  }
+} else {
+  Write-Host "Reminder: embed images/$Concept/$Name$ext in the doc named by used_in (or re-run with -Embed)."
+}
