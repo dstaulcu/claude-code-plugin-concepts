@@ -2,6 +2,13 @@
 
 Each entry starts with one line for readers, then the technical detail.
 
+## Unreleased
+
+**The repo now has an MIT licence, and the README speaks to two kinds of reader: everyone, then developers.**
+
+- Added an MIT `LICENSE` and a licence note in the README, including a pointer to check Google's terms before reusing the Gemini diagrams elsewhere.
+- Removed the README's administrator layer, which did not fit a knowledge base. Its content moved to the developer layer: using a copy of the repo, what the scripts read, write and send, and troubleshooting. The reading path for people who govern Claude Code for a team is unchanged.
+
 ## 0.3.0 - 2026-12-08
 
 **The README now guides readers in layers, from everyday users to developers, and the repo has a changelog and a contributing guide.**

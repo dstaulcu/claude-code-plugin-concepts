@@ -52,47 +52,6 @@ There is nothing to install. You can read everything on GitHub.
 
 ---
 
-## For administrators
-
-Two kinds of administrator use this repo. Both are covered here.
-
-**If you govern Claude Code for a team**, start with the [path for administrators](docs/paths/for-administrators.md), then [Governance and security](docs/10-governance-and-security.md) and [Enterprise architecture](docs/11-enterprise-architecture.md). Those pages cover managed settings, which marketplaces to allow, and a checklist for approving a plugin. Several details there are marked unverified; see the open issues whose titles start with "Verify" before you write policy from them.
-
-**If you keep a copy of this repo**, this is what you need to know.
-
-### Install, update and remove
-
-| Task | Command |
-|---|---|
-| Get a copy | `git clone https://github.com/dstaulcu/claude-code-plugin-concepts.git` |
-| Update | `git pull` inside the folder |
-| Remove | Delete the folder. Nothing is installed anywhere else. |
-
-The helper scripts in `tools/` need PowerShell 7 (`pwsh`). Reading the guides does not.
-
-### Settings and defaults
-
-There are no settings and no configuration files. The scripts take their options on the command line and do nothing until you run them. Nothing runs on its own.
-
-### What it reads, writes and sends
-
-- **Guides and diagrams:** read-only files.
-- **Scripts:** read the image file you point them at, and write only inside the repo folder: `images/`, the prompt records, `docs/gallery.md`, `prompts/queue.md`, and the guide named in a prompt record.
-- **Network:** the scripts make no network calls and do not run `git`. Nothing leaves your computer.
-- **Images** are made in Gemini by a person, outside this repo. The prompts are stored here in plain text, so never put secrets or internal names in a prompt.
-
-### Troubleshooting
-
-| Problem | Likely cause and fix |
-|---|---|
-| A picture does not show on GitHub | The image file is missing or the extension in the link is wrong. Run `pwsh tools/check-assets.ps1`. |
-| A guide still says "Diagram pending" | The image is not stored yet. Run the command in [prompts/queue.md](prompts/queue.md) with `-Embed`. |
-| `pwsh` is not found | Install PowerShell 7. The scripts will not run on Windows PowerShell 5. |
-| A link is broken | Links are relative paths. Check the file name and folder; there is no automated link check yet ([issue #13](https://github.com/dstaulcu/claude-code-plugin-concepts/issues/13)). |
-| A fact looks wrong or out of date | Compare it with the official documentation and open an issue. Each guide lists what to verify. |
-
----
-
 ## For developers
 
 ### How it works
@@ -126,6 +85,7 @@ The full workflow, the checks before publishing, and what we learned about writi
 README.md                                   this page
 CONTRIBUTING.md                             image workflow, prompt-writing lessons, release process
 CHANGELOG.md                                what changed in each release
+LICENSE                                     MIT licence
 docs/00-glossary.md ... 11-enterprise-architecture.md   the guides
 docs/paths/                                 reading paths for users, developers, administrators
 docs/gallery.md                             generated: latest render of every image with its prompt
@@ -148,6 +108,37 @@ There is no build and there are no automated tests yet. These commands keep the 
 | `pwsh tools/build-queue.ps1` | Regenerates `prompts/queue.md` |
 | `pwsh tools/check-assets.ps1` | Lists images without a prompt record, and prompts without an image |
 
+### Using a copy of this repo
+
+| Task | Command |
+|---|---|
+| Get a copy | `git clone https://github.com/dstaulcu/claude-code-plugin-concepts.git` |
+| Update | `git pull` inside the folder |
+| Remove | Delete the folder. Nothing is installed anywhere else. |
+
+The helper scripts need PowerShell 7 (`pwsh`). Reading the guides does not. There are no settings or configuration files, and the scripts do nothing until you run them.
+
+### What the scripts read, write and send
+
+- **Read:** the image file you point them at, plus the prompt records and guides.
+- **Write:** only inside the repo folder: `images/`, the prompt records, `docs/gallery.md`, `prompts/queue.md`, and the guide named in a prompt record.
+- **Network:** none. The scripts make no network calls and do not run `git`. Nothing leaves your computer.
+- **Images** are made in Gemini by a person, outside this repo. Prompts are stored here in plain text and the repo is public, so never put secrets or internal names in a prompt.
+
+### Troubleshooting
+
+| Problem | Likely cause and fix |
+|---|---|
+| A picture does not show on GitHub | The image file is missing or the extension in the link is wrong. Run `pwsh tools/check-assets.ps1`. |
+| A guide still says "Diagram pending" | The image is not stored yet. Run the command in [prompts/queue.md](prompts/queue.md) with `-Embed`. |
+| `pwsh` is not found | Install PowerShell 7. The scripts will not run on Windows PowerShell 5. |
+| A link is broken | Links are relative paths. Check the file name and folder; there is no automated link check yet ([issue #13](https://github.com/dstaulcu/claude-code-plugin-concepts/issues/13)). |
+| A fact looks wrong or out of date | Compare it with the official documentation and open an issue. Each guide lists what to verify. |
+
 ### Release process
 
 Releases are GitHub releases cut from `main`, tagged with the plain version number (`0.1.0`, `0.2.0`) and a short title. Before each one, compare the repo description, this README, the diagrams and the [CHANGELOG](CHANGELOG.md) with what changed since the last tag. The steps are in [CONTRIBUTING.md](CONTRIBUTING.md#releasing).
+
+### Licence
+
+[MIT](LICENSE). The diagrams were generated with Gemini. Before reusing them outside this repo, check Google's current terms for generated content.
