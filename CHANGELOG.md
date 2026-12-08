@@ -2,7 +2,7 @@
 
 Each entry starts with one line for readers, then the technical detail.
 
-## Unreleased
+## 0.3.0 - 2026-12-08
 
 **The README now guides readers in layers, from everyday users to developers, and the repo has a changelog and a contributing guide.**
 
